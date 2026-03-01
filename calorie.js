@@ -37,3 +37,5 @@ function handleSwipe() {
         appPage.classList.remove("active");
     }
 }
+
+
