@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* HOME PAGE */
+.home {
+    height: 100vh;
+    background: url("assets/480c8f8e-cc81-451e-a725-9666ca6eb2e0.webp") center/cover no-repeat;
+    position: relative;
+}
+
+/* DARK OVERLAY */
+.overlay {
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.swipe {
+    position: absolute;
+    bottom: 40px;
+    animation: bounce 1.5s infinite;
+}
+
+/* NEXT PAGE */
+.app-page {
+    position: absolute;
+    top: 100%;
+    height: 100vh;
+    width: 100%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: 0.6s ease;
+}
+
+/* SLIDE UP */
+.app-page.active {
+    top: 0;
+}
+
+@keyframes bounce {
+    0%,100% {transform: translateY(0);}
+    50% {transform: translateY(-10px);}
+}
