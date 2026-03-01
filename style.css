@@ -22,6 +22,17 @@ body {
     align-items: center;
 }
 
+ .overlay h1 {
+  font-family: "Lobster Two",sans-serif;
+  letter-spacing: 4px;
+  font-size: 3.5rem;
+  font-optical-sizing:auto;
+  font-weight: 1000;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
 .swipe {
     position: absolute;
     bottom: 40px;
@@ -34,7 +45,7 @@ body {
     top: 100%;
     height: 100vh;
     width: 100%;
-    background: white;
+    background: #E8F48C;
     display: flex;
     justify-content: center;
     align-items: center;
